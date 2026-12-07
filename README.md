@@ -13,11 +13,6 @@
   An elegant and interactive Indian wedding invitation website created for Avdesh & Aarti.
 </p>
 
-<p align="center">
-  [![Live Demo](https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_Website-9B1B30?style=for-the-badge)](https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/)
-  [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/krishnabhatt72/Wedding-Invitation-Avdesh-Bhatt)
-</p>
-
 ---
 
 ## 🌐 Live Preview

@@ -28,8 +28,6 @@ The website showcases wedding celebrations, couple introductions, family details
 
 It is designed with a traditional Indian wedding theme, elegant visuals, smooth animations and a responsive layout to provide guests with a memorable digital invitation experience.
 
-💍 A beautiful and responsive Indian Wedding Invitation Website for Avdesh & Aarti, built using HTML5, CSS3 and JavaScript with animations, countdown timer, photo gallery, background music and WhatsApp RSVP.
-
 ### 🎯 Project Goals
 
 - Create a beautiful digital wedding invitation.

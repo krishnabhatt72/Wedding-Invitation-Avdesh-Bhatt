@@ -1,105 +1,139 @@
 # 💍 Avdesh ❤️ Aarti | Royal Wedding Invitation
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-Wedding%20Invitation-9B1B30?style=for-the-badge](https://img.shields.io/badge/Project-Wedding%20Invitation-9B1B30?style=for-the-badge)" alt="Project">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Responsive-Design-2EA44F?style=for-the-badge](https://img.shields.io/badge/Responsive-Design-2EA44F?style=for-the-badge)" alt="Responsive"> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Project-Wedding%20Invitation-9B1B30?style=for-the-badge](https://img.shields.io/badge/Project-Wedding%20Invitation-9B1B30?style=for-the-badge)" alt="Project">
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">
+&#x20; \<img src="[https://img.shields.io/badge/Responsive-Design-2EA44F?style=for-the-badge](https://img.shields.io/badge/Responsive-Design-2EA44F?style=for-the-badge)" alt="Responsive Design">
+&#x20; \<img src="[https://img.shields.io/badge/Hosted-GitHub%20Pages-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Hosted-GitHub%20Pages-181717?style=for-the-badge\&logo=github)" alt="GitHub Pages">
+\</p>
 
-\<h3 align="center">   ✨ A Beautiful Digital Wedding Invitation Experience ✨ \</h3>
+\<h3 align="center">
+&#x20; ✨ A Beautiful Digital Wedding Invitation Experience ✨
+\</h3>
 
-\<p align="center">   An elegant and interactive Indian wedding invitation website created for   \<b>Avdesh & Aarti\</b>, combining traditional wedding aesthetics with modern web technologies. \</p>
+\<p align="center">   An elegant, interactive and responsive Indian wedding invitation website   created to celebrate the beautiful journey of Avdesh & Aarti. \</p>
 
-\<p align="center">   \<a href="[https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/](https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/)">     \<img src="[https://img.shields.io/badge/🌐\_Live_Demo-Visit_Website-9B1B30?style=for-the-badge](https://img.shields.io/badge/🌐_Live_Demo-Visit_Website-9B1B30?style=for-the-badge)" alt="Live Demo">   \</a> \</p>
+\<p align="center">   \<a href="[https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/](https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/)">     \<img src="[https://img.shields.io/badge/🌐\_LIVE_DEMO-Visit_Website-9B1B30?style=for-the-badge](https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_Website-9B1B30?style=for-the-badge)" alt="Live Demo">   \</a>   \<a href="[https://github.com/krishnabhatt72/Wedding-Invitation-Avdesh-Bhatt](https://github.com/krishnabhatt72/Wedding-Invitation-Avdesh-Bhatt)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" alt="GitHub Repository">   \</a> \</p>
 
 ---
 
-## 🌐 Live Preview
+## 🌐 Live Demo
 
-🔗 **Live Website:**
-[https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/](https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/)
+\<p align="center">
+&#x20; \<a href="[https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/](https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/)">
+&#x20;   \<b>💍 Explore the Wedding Invitation Website\</b>
+&#x20; \</a>
+\</p>
 
-🔗 **GitHub Repository:**
-[https://github.com/krishnabhatt72/Wedding-Invitation-Avdesh-Bhatt](https://github.com/krishnabhatt72/Wedding-Invitation-Avdesh-Bhatt)
+| Platform                | Link                                                                                  |
+| ----------------------- | ------------------------------------------------------------------------------------- |
+| 🌐 Live Website         | [Open Website](https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/)     |
+| 💻 GitHub Repository    | [View Source Code](https://github.com/krishnabhatt72/Wedding-Invitation-Avdesh-Bhatt) |
+| 👨‍💻 Developer Profile | [Krishna Chandra Bhatt](https://github.com/krishnabhatt72)                            |
 
 ---
 
 ## 📖 About The Project
 
-**Avdesh ❤️ Aarti Wedding Invitation** is a beautifully designed digital wedding invitation website that transforms a traditional Indian wedding card into an interactive online experience.
+**Avdesh ❤️ Aarti – Royal Wedding Invitation** is a beautiful digital wedding invitation website designed to transform a traditional Indian wedding invitation into a modern and interactive online experience.
 
-The website showcases wedding celebrations, couple introductions, family details, countdown timer, venue information, photographs and RSVP functionality.
+The project combines traditional Indian wedding aesthetics with modern frontend web technologies to create an elegant, visually appealing and user-friendly experience.
 
-It is designed with a traditional Indian wedding theme, elegant visuals, smooth animations and a responsive layout to provide guests with a memorable digital invitation experience.
+It includes personalized couple introductions, wedding countdown, celebration details, a love story timeline, photo gallery, wedding venue information and WhatsApp RSVP functionality.
 
-### 🎯 Project Goals
+The website is designed to work across mobile phones, tablets, laptops and desktop computers.
 
-- Create a beautiful digital wedding invitation.
-- Combine traditional Indian wedding aesthetics with modern UI design.
-- Provide an interactive experience for wedding guests.
-- Make wedding information easily accessible.
-- Ensure compatibility across mobile, tablet and desktop devices.
+### 🎯 Project Objectives
 
----
-
-## ✨ Features
-
-| Feature                | Description                                                    |
-| ---------------------- | -------------------------------------------------------------- |
-| 💍 Wedding Invitation  | Elegant and personalized digital wedding invitation.           |
-| 🎨 Royal UI Design     | Traditional Indian wedding-inspired visual design.             |
-| 👰 Couple Introduction | Dedicated bride and groom introduction section.                |
-| ⏳ Live Countdown       | Dynamic countdown displaying days, hours, minutes and seconds. |
-| 🎉 Wedding Events      | Haldi, Mehndi, Wedding and Reception details.                  |
-| 🖼️ Photo Gallery      | Beautiful wedding photographs and memories.                    |
-| 🎵 Background Music    | Wedding-themed background music.                               |
-| 📍 Venue Details       | Wedding location and Google Maps directions.                   |
-| 💌 RSVP Form           | Guests can submit their attendance response through WhatsApp.  |
-| 📱 Responsive Layout   | Designed for mobile, tablet and desktop screens.               |
-| ✨ Animations           | Smooth visual transitions and interactive effects.             |
+- Create a personalized digital wedding invitation.
+- Combine traditional Indian wedding culture with modern web design.
+- Provide guests with all important wedding information in one place.
+- Create an interactive and memorable user experience.
+- Build a responsive website using HTML, CSS and JavaScript.
 
 ---
 
-## 💑 Couple Details
+## ✨ Key Features
+
+| Feature                 | Description                                                   |
+| ----------------------- | ------------------------------------------------------------- |
+| 💍 Royal Wedding Design | Elegant Indian wedding-inspired interface.                    |
+| 💑 Couple Introduction  | Dedicated bride and groom introduction section.               |
+| ⏳ Live Countdown        | Dynamic days, hours, minutes and seconds countdown.           |
+| 🎉 Wedding Events       | Dedicated Haldi, Mehndi, Wedding and Reception sections.      |
+| ❤️ Love Story           | Beautiful timeline showcasing the couple's journey.           |
+| 🖼️ Photo Gallery       | Dedicated gallery for bride and groom photographs.            |
+| 🎵 Background Music     | Wedding-themed background music experience.                   |
+| 📍 Wedding Venue        | Venue details with Google Maps directions.                    |
+| 💌 WhatsApp RSVP        | Guests can submit their attendance response through WhatsApp. |
+| ✨ Smooth Animations     | Animated sections and visual transitions.                     |
+| 🌸 Decorative Elements  | Traditional wedding-inspired decorative graphics.             |
+| 📱 Responsive Design    | Layout optimized for different screen sizes.                  |
+
+---
+
+## 💑 Meet The Couple
+
+\<div align="center">
 
 ### 🤵 Groom – Avdesh Bhatt
 
-Son of Mr. Gajendra Prasad Bhatt & Mrs. Jamotri Devi.
+**Son of Mr. Gajendra Prasad Bhatt & Mrs. Jamotri Devi**
+
+❤️
 
 ### 👰 Bride – Aarti Semwal
 
-Daughter of Mr. Jayendra Semwal & Mrs. Manju Devi.
+**Daughter of Mr. Jayendra Semwal & Mrs. Manju Devi**
+
+\</div>
 
 ---
 
-## 📅 Wedding Celebration
+## 📅 Wedding Celebrations
 
-| Event       | Date             | Details                         |
-| ----------- | ---------------- | ------------------------------- |
-| 🌼 Haldi    | 25 November 2026 | 11:00 AM onwards                |
-| 🌿 Mehndi   | 25 November 2026 | 08:00 PM onwards                |
-| 💍 Wedding  | 26 November 2026 | Jakhni, Lambgaon, Tehri Garhwal |
-| ✨ Reception | 26 November 2026 | 08:30 PM onwards                |
+The website includes the following wedding celebration details:
 
----
-
-## 📍 Wedding Location
-
-**Venue:** Jakhni, Lambgaon, Tehri Garhwal, Uttarakhand, India.
-
-📌 [Get Wedding Location on Google Maps](https://maps.app.goo.gl/rWKYcjGSRj7dMPpS9?g_st=aw)
+| Celebration | Date             | Time             | Venue                           |
+| ----------- | ---------------- | ---------------- | ------------------------------- |
+| 🌼 Haldi    | 25 November 2026 | 11:00 AM onwards | Maneri, Uttarkashi              |
+| 🌿 Mehndi   | 25 November 2026 | 08:00 PM onwards | Event Venue                     |
+| 💍 Wedding  | 26 November 2026 | Auspicious Time  | Jakhni, Lambgaon, Tehri Garhwal |
+| ✨ Reception | 26 November 2026 | 08:30 PM onwards | Maneri, Uttarkashi              |
 
 ---
 
-## 🛠️ Technologies Used
+## 📍 Wedding Venue
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,github,vscode](https://skillicons.dev/icons?i=html,css,js,github,vscode)" alt="Technologies"> \</p>
+**Venue:** Seva Ashram, Maneri, Uttarkashi
+**Address:** Gangotri Road, Uttarkashi, Uttarakhand – 249193
 
-| Technology   | Purpose                                 |
-| ------------ | --------------------------------------- |
-| HTML5        | Website structure and content           |
-| CSS3         | Styling, layout and animations          |
-| JavaScript   | Interactivity and dynamic functionality |
-| Google Fonts | Typography                              |
-| Google Maps  | Wedding venue navigation                |
-| Git & GitHub | Version control and source code hosting |
-| GitHub Pages | Website deployment                      |
+\<p align="center">
+&#x20; \<a href="[https://maps.app.goo.gl/rWKYcjGSRj7dMPpS9?g_st=aw](https://maps.app.goo.gl/rWKYcjGSRj7dMPpS9?g_st=aw)">
+&#x20;   \<img src="[https://img.shields.io/badge/📍\_Get_Directions-Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/📍_Get_Directions-Google_Maps-4285F4?style=for-the-badge\&logo=googlemaps\&logoColor=white)" alt="Google Maps">
+&#x20; \</a>
+\</p>
+
+---
+
+## 🛠️ Technologies & Tools
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,github,vscode](https://skillicons.dev/icons?i=html,css,js,github,vscode)" alt="Technologies">
+\</p>
+
+| Technology         | Purpose                                        |
+| ------------------ | ---------------------------------------------- |
+| HTML5              | Website structure and content                  |
+| CSS3               | Styling, responsive layouts and animations     |
+| JavaScript         | Interactive elements and dynamic functionality |
+| Google Maps        | Wedding venue navigation                       |
+| Git                | Version control                                |
+| GitHub             | Source code hosting                            |
+| GitHub Pages       | Website deployment                             |
+| Visual Studio Code | Development environment                        |
 
 ---
 
@@ -114,7 +148,6 @@ Wedding-Invitation-Avdesh-Bhatt/
 │   └── PNG/
 │
 ├── Music/
-│   └── Wedding Background Music
 │
 ├── index.html
 │
@@ -125,27 +158,36 @@ Wedding-Invitation-Avdesh-Bhatt/
 └── README.md
 ```
 
+### 📁 Folder Information
+
+- **Images/** – Contains bride, groom and decorative images.
+- **Music/** – Contains background music assets.
+- **index.html** – Main website structure.
+- **style.css** – Website styling, layout and animations.
+- **script.js** – Interactive website functionality.
+- **README.md** – Project documentation.
+
 ---
 
 ## 🚀 Getting Started
 
-Follow these steps to run the project locally.
+Follow these instructions to run the project on your local computer.
 
 ### 1. Clone the Repository
+
+Open your terminal or CMD and execute:
 
 ```bash
 git clone https://github.com/krishnabhatt72/Wedding-Invitation-Avdesh-Bhatt.git
 ```
 
-### 2. Navigate to Project Directory
+### 2. Navigate to Project Folder
 
 ```bash
 cd Wedding-Invitation-Avdesh-Bhatt
 ```
 
-### 3. Open the Project
-
-Open the project folder in Visual Studio Code.
+### 3. Open in Visual Studio Code
 
 ```bash
 code .
@@ -153,56 +195,101 @@ code .
 
 ### 4. Run the Website
 
-Open `index.html` in your browser.
+Open the `index.html` file in your browser.
 
-You can also use the Live Server extension in Visual Studio Code for local development.
+Alternatively, install the **Live Server** extension in Visual Studio Code and click:
 
----
+`Go Live`
 
-## 🌍 Deployment
-
-This project is hosted using **GitHub Pages**.
-
-### Live Website
-
-[https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/](https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/)
-
-### Deploy Your Own Version
-
-1. Fork or clone this repository.
-2. Open repository Settings.
-3. Navigate to Pages.
-4. Select the `master` branch.
-5. Select `/ (root)` as the deployment folder.
-6. Click Save.
-
-Your website will be published using GitHub Pages.
+Your website will open in the browser.
 
 ---
 
-## 📱 Responsive Design
+## 🌍 Deployment – GitHub Pages
 
-The website is designed to provide a smooth browsing experience across:
+This project is deployed using GitHub Pages.
 
-- 📱 Mobile Phones
-- 📲 Tablets
-- 💻 Laptops
+### Deployment Steps
+
+1. Open your GitHub repository.
+2. Navigate to **Settings**.
+3. Select **Pages** from the sidebar.
+4. Under Build and Deployment, select **Deploy from a branch**.
+5. Select the `master` branch.
+6. Select `/ (root)` as the folder.
+7. Click **Save**.
+
+After successful deployment, your website will be available at:
+
+[**https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/**](https://krishnabhatt72.github.io/Wedding-Invitation-Avdesh-Bhatt/)
+
+---
+
+## 📱 Responsive Compatibility
+
+The website is designed to provide a smooth browsing experience on:
+
+- 📱 Android & iOS Smartphones
+- 📲 Tablets and iPads
+- 💻 Windows & Mac Laptops
 - 🖥️ Desktop Computers
+
+---
+
+## 🎨 Design Highlights
+
+The website focuses on combining traditional Indian wedding aesthetics with modern frontend development.
+
+- Elegant wedding-inspired typography.
+- Decorative floral and traditional design elements.
+- Smooth scrolling and reveal animations.
+- Beautifully structured content sections.
+- Responsive layouts for different devices.
+- Interactive wedding invitation experience.
 
 ---
 
 ## 👨‍💻 Developer
 
-\<p align="center">   \<b>Krishna Chandra Bhatt\</b>   \<br>   Frontend Web Developer | HTML | CSS | JavaScript   \<br>\<br>   \<a href="[https://github.com/krishnabhatt72](https://github.com/krishnabhatt72)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \</a> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Developer-Krishna%20Chandra%20Bhatt-9B1B30?style=for-the-badge](https://img.shields.io/badge/Developer-Krishna%20Chandra%20Bhatt-9B1B30?style=for-the-badge)" alt="Developer">
+\</p>
+
+\<h3 align="center">Krishna Chandra Bhatt\</h3>
+
+\<p align="center">
+&#x20; Frontend Web Developer | HTML | CSS | JavaScript
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/krishnabhatt72](https://github.com/krishnabhatt72)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile">
+&#x20; \</a>
+\</p>
 
 ---
 
 ## ❤️ A Special Message
 
-This project is more than just a website. It is a digital invitation created to celebrate love, happiness and the beginning of a beautiful new journey.
+This project is more than just a website.
 
-**Made with ❤️ by Krishna Chandra Bhatt**
+It represents love, happiness, family traditions and the beginning of a beautiful new journey.
+
+A digital invitation created with creativity, dedication and ❤️ to celebrate the special moments of **Avdesh & Aarti**.
 
 ---
 
-\<p align="center">   ⭐ If you like this project, consider giving it a star!   \<br>   \<b>Thank you for visiting!\</b> 🙏 \</p>
+## ⭐ Support
+
+If you like this project:
+
+- ⭐ Give this repository a Star.
+- 🍴 Fork the repository.
+- 📢 Share the project with others.
+- 💡 Feel free to explore and learn from the source code.
+
+\<p align="center">
+&#x20; \<b>Made with ❤️ by Krishna Chandra Bhatt\</b>
+&#x20; \<br>\<br>
+&#x20; ✨ Thank You for Visiting! ✨
+\</p>
